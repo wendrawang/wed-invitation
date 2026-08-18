@@ -1,0 +1,7 @@
+# Copy menjadi .dev.vars untuk local development.
+# Jangan commit .dev.vars atau secret produksi.
+CHECKIN_SECRET="ganti-dengan-passphrase-minimal-16-karakter"
+
+# Opsional: isi setelah Google Apps Script selesai di-deploy.
+SHEETS_WEBHOOK_URL=""
+SHEETS_SHARED_SECRET=""
