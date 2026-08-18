@@ -1,0 +1,4 @@
+# Satu nama undangan per baris. Baris kosong dan baris berawalan # diabaikan.
+Bapak Andi & Ibu Sari
+Keluarga Budi Santoso
+Kevin & Partner
